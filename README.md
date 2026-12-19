@@ -1,4 +1,4 @@
-![DualSense Contanki Banner](DualSense%20Contanki_%20Anki%20Controller%20Support.png)
+![DualSense Contanki Banner](Dualsenseimage.jpeg)
 
 # DualSense Contanki
 
