@@ -72,3 +72,4 @@ This project builds upon the original work and retains its applicable licensing 
 Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the `LICENSE` file for details.
 
 This is an independent community project and is not affiliated with Sony or Anki.
+Development assistance provided by Claude (Anthropic).
