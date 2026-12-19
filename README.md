@@ -1,7 +1,8 @@
 ![DualSense Contanki Banner](DualSense%20Contanki_%20Anki%20Controller%20Support.png)
 
 # DualSense Contanki
-# DualSense Contanki: PS5 DualSense & Controller Support for Anki
+
+### PS5 DualSense & Controller Support for Anki
 
 **DualSense Contanki** is an enhanced fork of [Contanki](ORIGINAL_CONTANKI_GITHUB_URL) that allows users to control Anki using a PlayStation 5 DualSense controller, DualSense Edge, and other compatible gamepads.
 
