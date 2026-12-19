@@ -4,9 +4,9 @@
 
 ### PS5 DualSense & Controller Support for Anki
 
-**DualSense Contanki** is an enhanced fork of [Contanki](https://github.com/roxgib/anki-contanki) that allows users
+**DualSense Contanki** is an enhanced fork of [Contanki](https://github.com/roxgib/anki-contanki) that lets you review and control Anki with a PlayStation 5 DualSense controller, including wirelessly over Bluetooth on macOS.
 
-This fork builds upon the original Contanki project with improved macOS Bluetooth support, controller detection, analogue stick controls, battery monitoring and interface improvements.
+This fork builds upon the original Contanki project with native macOS Bluetooth support, improved controller detection, working analogue stick controls, controller feedback (rumble and light bar), a smoother cursor, and interface improvements.
 
 ## Installation
 
@@ -14,14 +14,24 @@ Download the latest `.ankiaddon` file from the [GitHub Releases](https://github.
 
 Alternatively, install through [AnkiWeb](https://ankiweb.net/shared/info/345046714) using add-on code `345046714`.
 
-## What's New in DualSense Contanki
+## What's New in v1.1.0
 
-- **Native macOS Bluetooth Support:** Adds a native Apple `GameController` framework backend, allowing PS5 DualSense controllers to connect wirelessly over Bluetooth on macOS.
-- **Fixed Analogue Stick & Cursor Controls:** Fixes an axis-binding lookup bug so the right stick smoothly moves the mouse cursor and the left stick handles scrolling and navigation.
-- **Improved Controller Detection:** Adds DualSense Edge support (PID `0df2`), improves wireless PlayStation controller recognition, polls every 1.5 seconds to detect dropped connections, and fixes Switch Pro controllers being misidentified as Joy-Cons.
-- **Live Battery Status & Low-Battery Alerts:** Displays DualSense battery percentage and charging status on macOS, with a warning when battery drops to 15% or below.
-- **Modern UI Refresh:** Updates the Quick Select menu with rounded, translucent cards and blue selection highlights, alongside improved button hints for Light and Night modes.
-- **Built-in Diagnostics:** Adds a **Tools → Contanki Diagnostics** menu to inspect controller and backend status.
+- **Rumble feedback (macOS):** A short vibration when you answer a card. *Again* is the strongest, *Easy* the lightest. Strength is adjustable.
+- **Light bar colours (macOS):** The DualSense light bar changes with what you're doing: blue on the deck list, green while reviewing, purple in dialogs, and red when the battery is low. Brightness is adjustable.
+- **Smoother cursor:** Optional smoothing eases in stick movement and filters jitter. Slow movement is now also even in all directions (previously it drifted left and up).
+- **Precision mode:** Hold the left trigger to slow the cursor to a percentage of normal speed (30% by default) for fine movements.
+- **Auto-hide cursor:** The mouse pointer hides after a pause and reappears as soon as you move the stick or mouse.
+- **New Extras tab:** Every new feature can be switched on or off, and tuned, in the add-on's settings.
+- **Refreshed settings window:** Modernised tabs, group cards and buttons for Light and Night modes.
+
+## What's in v1.0.0
+
+- **Native macOS Bluetooth support:** Adds a native Apple `GameController` framework backend, allowing DualSense controllers to connect wirelessly over Bluetooth on macOS.
+- **Fixed analogue stick & cursor controls:** Fixes an axis-binding lookup bug so the right stick moves the mouse cursor and the left stick handles scrolling and navigation.
+- **Improved controller detection:** Adds DualSense Edge support (PID `0df2`), better recognition of wireless PlayStation controllers, a periodic scan (every 1.5 seconds) that picks up controllers the browser engine misses, and fixes Switch Pro controllers being misidentified as Joy-Cons.
+- **Live battery status & low-battery alerts:** Shows DualSense battery percentage and charging status on macOS, with a warning at 15% or below.
+- **Modern Quick Select menu:** Rounded, translucent cards with blue selection highlights, and improved button hints for Light and Night modes.
+- **Built-in diagnostics:** **Tools → Contanki Diagnostics** shows controller and backend status.
 
 ## Core Features
 
@@ -48,10 +58,21 @@ Contanki also includes a Quick Select menu, which by default is opened using the
 
 By default:
 - **Right stick:** Moves and clicks the mouse cursor.
+- **Left trigger (held) + right stick:** Precision cursor movement.
 - **L2 + Right stick:** Performs secondary mouse clicks.
 - **Left stick:** Scrolls and navigates between views.
 
 Sticks can be reassigned and configured in button mode, allowing actions to be assigned to individual stick directions.
+
+### Extras (Settings → Extras)
+
+| Option | What it does |
+| --- | --- |
+| Rumble on Answer / Strength | Vibration when answering a card (macOS, DualSense) |
+| DualSense Light Bar / Brightness | Colour-codes the light bar by Anki state (macOS, DualSense) |
+| Cursor Smoothing | Eases in cursor movement; 0 turns it off |
+| Precision Cursor on Left Trigger / Speed % | Slows the cursor while the left trigger is held |
+| Auto-Hide Cursor / Delay | Hides the pointer after a pause |
 
 ## Known Issues
 
@@ -60,6 +81,8 @@ Sticks can be reassigned and configured in button mode, allowing actions to be a
 - The add-on does not function in the profile window.
 - Webview context menus cannot be opened or closed.
 - Touchpad clicks are not exposed through the native macOS Bluetooth backend.
+- Rumble and light bar control are macOS-only.
+- Holding the left trigger for precision mode also triggers any action you've bound to that trigger.
 
 ### Compatibility
 
