@@ -1,4 +1,4 @@
-![DualSense Contanki Banner](Dualsenseimage.jpeg)
+![DualSense Contanki Banner](UpdatedArt.jpeg)
 
 # DualSense Contanki
 
