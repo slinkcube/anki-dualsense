@@ -4,7 +4,7 @@
 
 ### PS5 DualSense & Controller Support for Anki
 
-**DualSense Contanki** is an enhanced fork of [Contanki](ORIGINAL_CONTANKI_GITHUB_URL) that allows users to control Anki using a PlayStation 5 DualSense controller, DualSense Edge, and other compatible gamepads.
+**DualSense Contanki** is an enhanced fork of [Contanki](https://github.com/roxgib/anki-contanki) that allows users
 
 This fork builds upon the original Contanki project with improved macOS Bluetooth support, controller detection, analogue stick controls, battery monitoring and interface improvements.
 
@@ -69,7 +69,7 @@ Sticks can be reassigned and configured in button mode, allowing actions to be a
 
 ## Credits & Licence
 
-DualSense Contanki is a modified fork of [Contanki](ORIGINAL_CONTANKI_GITHUB_URL), originally created by **roxgib** (AnkiWeb add-on code `1898790263`).
+DualSense Contanki is a modified fork of [Contanki](https://github.com/roxgib/anki-contanki), originally created by **roxgib** (AnkiWeb add-on code `1898790263`).
 
 This project builds upon the original work and retains its applicable licensing and copyright notices.
 
