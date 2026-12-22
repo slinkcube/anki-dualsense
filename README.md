@@ -1,4 +1,4 @@
-![DualSense Contanki Banner](dualsensev2.JPEG)
+![DualSense Contanki Banner](V2image.jpeg)
 
 # DualSense Contanki V.2.0.0
 
