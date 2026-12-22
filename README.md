@@ -1,4 +1,4 @@
-![DualSense Contanki Banner](UpdatedArt.jpeg)
+![DualSense Contanki Banner](dualsensev2.JPEG)
 
 # DualSense Contanki
 
@@ -6,7 +6,7 @@
 
 **DualSense Contanki** is an enhanced fork of [Contanki](https://github.com/roxgib/anki-contanki) that lets you review and control Anki with a PlayStation 5 DualSense controller, including wirelessly over Bluetooth on macOS.
 
-This fork builds upon the original Contanki project with native macOS Bluetooth support, improved controller detection, working analogue stick controls, controller feedback (rumble and light bar), a smoother cursor, and interface improvements.
+This fork builds upon the original Contanki project with native macOS Bluetooth support, improved controller detection, working analogue stick controls, controller feedback (rumble and light bar), a touchpad mouse, a smoother cursor, and interface improvements.
 
 ## Installation
 
@@ -16,11 +16,16 @@ Alternatively, install through [AnkiWeb](https://ankiweb.net/shared/info/3450467
 
 ## What's New
 
-### v1.1.1
+### v1.2.0
 
+- **Touchpad mouse (macOS):** Slide a finger on the DualSense touchpad to move the pointer, like a laptop trackpad. The pointer ignores the first few millimetres after your finger lands, so pressing the pad doesn't make it wander. Sensitivity is adjustable.
+- **Touchpad click (macOS):** The touchpad press can be bound to any action, including over Bluetooth, and now clicks by default.
+- **New default controls:** On a fresh install or reset profile, **Share** is Sync and the **touchpad press** is Click.
+- **Rumble is now off by default:** It's a nice extra but not for everyone. Switch it on in the Extras tab.
 - **Fixed:** The DualSense light bar now changes colour correctly on macOS.
-- **Added:** Touchpad click support over Bluetooth on macOS. Bind **Pad** to any action in the Controls tab.
-- **Improved:** **Tools → Contanki Diagnostics** now shows whether macOS exposes a light bar and haptics for your controller.
+- **Renamed:** The add-on now appears as **anki-dualsense** in Tools → Add-ons.
+- **Improved:** **Tools → Contanki Diagnostics** now shows whether macOS exposes a light bar, haptics and touchpad for your controller.
+- **Under the hood:** The Extras tab is laid out in two columns, and there are new automated tests for the new features.
 
 ### v1.1.0
 
@@ -62,6 +67,15 @@ It is recommended that you start with the default bindings and customise them as
 
 Contanki also includes a Quick Select menu, which by default is opened using the right trigger. This menu provides access to additional Anki functions and displays an overlay showing the available controls for the current screen.
 
+### Default Controls
+
+A few defaults for DualSense controllers on a fresh install:
+- **Share button:** Sync.
+- **Touchpad press:** Click.
+- **Touchpad swipe:** Moves the mouse pointer (macOS).
+
+If you're upgrading, your existing bindings are kept. You can change any of these in the Controls tab.
+
 ### Analogue Sticks
 
 By default:
@@ -78,11 +92,12 @@ Sticks can be reassigned and configured in button mode, allowing actions to be a
 
 | Option | What it does |
 | --- | --- |
-| Rumble on Answer / Strength | Vibration when answering a card (macOS, DualSense) |
+| Rumble on Answer / Strength | Vibration when answering a card (macOS, DualSense). Off by default |
 | DualSense Light Bar / Brightness | Colour-codes the light bar by Anki state (macOS, DualSense) |
 | Cursor Smoothing | Eases in cursor movement; 0 turns it off |
 | Precision Cursor on Left Trigger / Speed % | Slows the cursor while the left trigger is held |
 | Auto-Hide Cursor / Delay | Hides the pointer after a pause |
+| Touchpad Mouse / Sensitivity | Moves the pointer with the DualSense touchpad (macOS) |
 
 ## Known Limitations
 
@@ -94,7 +109,7 @@ Sticks can be reassigned and configured in button mode, allowing actions to be a
 ### Compatibility
 
 - Requires Anki **2.1.66 or later**.
-- Native Bluetooth support, rumble, light bar control, battery status and touchpad click are macOS-only.
+- Native Bluetooth support, rumble, light bar control, battery status, touchpad mouse and touchpad click are macOS-only.
 - Not compatible with Anjoy.
 - Has minor issues with Customize Keyboard Shortcuts. As a workaround, create a custom action in Contanki's options using your assigned keyboard shortcut.
 
