@@ -1,125 +1,82 @@
 ![DualSense Contanki Banner](dualsensev2.JPEG)
 
-# DualSense Contanki
+# DualSense Contanki V.2.0.0
 
-### PS5 DualSense & Controller Support for Anki
+**Study Anki with your PS5 DualSense. Lean back and get through your cards with your thumbs.**
 
-**DualSense Contanki** is an enhanced fork of [Contanki](https://github.com/roxgib/anki-contanki) that lets you review and control Anki with a PlayStation 5 DualSense controller, including wirelessly over Bluetooth on macOS.
+DualSense Contanki brings together native DualSense support and the study features of Ultimate Anki Controller. It builds on [Contanki](https://github.com/roxgib/anki-contanki).
 
-This fork builds upon the original Contanki project with native macOS Bluetooth support, improved controller detection, working analogue stick controls, controller feedback (rumble and light bar), a touchpad mouse, a smoother cursor, and interface improvements.
+## Install
 
-## Installation
+- **GitHub:** download the `.ankiaddon` from [Releases](https://github.com/slinkcube/anki-dualsense/releases), then use **Tools → Add-ons → Install from file**.
+- **AnkiWeb:** use code [`345046714`](https://ankiweb.net/shared/info/345046714).
 
-Download the latest `.ankiaddon` file from the [GitHub Releases](https://github.com/slinkcube/anki-dualsense/releases) page, then in Anki go to **Tools → Add-ons → Install from file** and restart.
+Use one or the other, then restart Anki. Connect by USB or Bluetooth and press any button.
 
-Alternatively, install through [AnkiWeb](https://ankiweb.net/shared/info/345046714) using add-on code `345046714`.
+Requires **Anki 23.10 or newer**. On macOS, if the cursor won't move, allow Anki under **System Settings → Privacy & Security → Accessibility**.
 
-## What's New
+## Features
 
-### v1.2.0
+**Studying**
+- Grade, undo, bury, flag and replay audio from the controller.
+- Hold a D-pad direction to move quickly through decks.
+- On-screen button guide and Quick Select on R2.
+- Optional button hints under your card.
 
-- **Touchpad mouse (macOS):** Slide a finger on the DualSense touchpad to move the pointer, like a laptop trackpad. The pointer ignores the first few millimetres after your finger lands, so pressing the pad doesn't make it wander. Sensitivity is adjustable.
-- **Touchpad click (macOS):** The touchpad press can be bound to any action, including over Bluetooth, and now clicks by default.
-- **New default controls:** On a fresh install or reset profile, **Share** is Sync and the **touchpad press** is Click.
-- **Rumble is now off by default:** It's a nice extra but not for everyone. Switch it on in the Extras tab.
-- **Fixed:** The DualSense light bar now changes colour correctly on macOS.
-- **Renamed:** The add-on now appears as **anki-dualsense** in Tools → Add-ons.
-- **Improved:** **Tools → Contanki Diagnostics** now shows whether macOS exposes a light bar, haptics and touchpad for your controller.
-- **Under the hood:** The Extras tab is laid out in two columns, and there are new automated tests for the new features.
+**DualSense extras (macOS)**
+- Touchpad mouse, press to click, two-finger scrolling.
+- Light bar colours: blue for decks, green for review, purple for dialogs, red for low battery.
+- Optional rumble when you answer.
+- Battery level, charging status and low-battery warning.
+- Precision cursor on L2, cursor smoothing and auto-hide.
 
-### v1.1.0
+**Setup**
+- Controller window with a drawing of your controller, a button tour and ready-made styles.
+- Custom button mappings and keyboard shortcuts.
+- AnkiMobile User Actions for revealing hints and clozes.
 
-- **Rumble feedback (macOS):** A short vibration when you answer a card. *Again* is the strongest, *Easy* the lightest. Strength is adjustable.
-- **Light bar colours (macOS):** The light bar changes with what you're doing: blue on the deck list, green while reviewing, purple in dialogs, and red when the battery is low. Brightness is adjustable.
-- **Smoother cursor:** Optional smoothing eases in stick movement and filters jitter. Slow movement is now also even in all directions (previously it drifted left and up).
-- **Precision mode:** Hold the left trigger to slow the cursor to a percentage of normal speed (30% by default) for fine movements.
-- **Auto-hide cursor:** The mouse pointer hides after a pause and reappears as soon as you move the stick or mouse.
-- **New Extras tab:** Every new feature can be switched on or off, and tuned, in the add-on's settings.
-- **Refreshed settings window:** Modernised tabs, group cards and buttons for Light and Night modes.
+## Default buttons (DualSense)
 
-### v1.0.0
+| Button | Reviewing | Deck list |
+| --- | --- | --- |
+| Cross | Show answer, then Good | Select |
+| Circle | Again | Expand / collapse |
+| Square | Hard | Browser |
+| Triangle | Easy | Statistics |
+| L1 | Undo | Undo |
+| R1 | Replay audio | |
+| L2 (hold) | Precision cursor | Precision cursor |
+| R2 | Button guide / Quick Select | Button guide / Quick Select |
+| D-pad up / down | Scroll | Previous / next deck |
+| D-pad left / right | Bury / flag | Previous / next due deck |
+| Share | Card info | |
+| Options | Main screen | Deck options |
+| Right stick | Move cursor, press to click | Move cursor, press to click |
+| Touchpad | Move cursor, press to click | Move cursor, press to click |
 
-- **Native macOS Bluetooth support:** Adds a native Apple `GameController` framework backend, allowing DualSense controllers to connect wirelessly over Bluetooth on macOS.
-- **Fixed analogue stick & cursor controls:** Fixes an axis-binding lookup bug so the right stick moves the mouse cursor and the left stick handles scrolling and navigation.
-- **Improved controller detection:** Adds DualSense Edge support (PID `0df2`), better recognition of wireless PlayStation controllers, a periodic scan (every 1.5 seconds) that picks up controllers the browser engine misses, and fixes Switch Pro controllers being misidentified as Joy-Cons.
-- **Live battery status & low-battery alerts:** Shows DualSense battery percentage and charging status on macOS, with a warning at 15% or below.
-- **Modern Quick Select menu:** Rounded, translucent cards with blue selection highlights, and improved button hints for Light and Night modes.
-- **Built-in diagnostics:** **Tools → Contanki Diagnostics** shows controller and backend status.
+Change any of these in the Controller window. DualSense-only settings are on its **DualSense** tab.
 
-## Core Features
+## Upgrading from 1.x
 
-- Review Anki flashcards using a gamepad.
-- Control almost any Anki feature without a keyboard or mouse.
-- Display an overlay showing the current control mappings.
-- Use cursor controls when the gamepad alone is insufficient.
-- Fully customise controller bindings.
-- Configure separate controls for different Anki contexts.
+Your settings and custom shortcuts carry over. A one-time cleanup removes clashes: if the touchpad press was Sync, it becomes Click. If you have Contanki, Ultimate Anki Controller or a second copy of this add-on installed, their setup is brought over and they are switched off.
 
-## Usage
+## Phone support
 
-Connect your controller via USB or Bluetooth, install the add-on, restart Anki and press any controller button to get started.
+AnkiMobile can't run add-ons, and your desktop button layout doesn't sync to it. The **Phone** panel only sets up what each User Action does on your cards. Assign buttons in AnkiMobile's own gamepad settings. It edits note type templates, so **back up first**.
 
-**macOS:** If cursor movement is blocked, enable Anki under **System Settings → Privacy & Security → Accessibility**.
+## Compatibility and limitations
 
-Controls can be reassigned through the add-on's configuration dialog. You can assign controls for individual contexts (review, deck browser, etc.), alongside global settings used when a context-specific control isn't assigned.
+- Tested by the maintainer on macOS. Windows, Linux and other controllers are not yet tested in this release.
+- Native Bluetooth and the DualSense extras are macOS only.
+- Control outside Anki's main window is limited, and unavailable in the profile window.
 
-It is recommended that you start with the default bindings and customise them as needed.
+Problems? [Open an issue](https://github.com/slinkcube/anki-dualsense/issues) with the text from **Tools → DualSense Contanki Diagnostics**.
 
-Contanki also includes a Quick Select menu, which by default is opened using the right trigger. This menu provides access to additional Anki functions and displays an overlay showing the available controls for the current screen.
+## Credits and licence
 
-### Default Controls
+- [Contanki](https://github.com/roxgib/anki-contanki) by Sam Bradshaw (roxgib)
+- [Ultimate Anki Controller](https://correllsoftware.com/anki/) by Matthew Correll
+- Button art by Nicolae (Xelu) Berbece (CC0); three.js by the Three.js Authors (MIT)
+- Development assistance by Claude (Anthropic)
 
-A few defaults for DualSense controllers on a fresh install:
-- **Share button:** Sync.
-- **Touchpad press:** Click.
-- **Touchpad swipe:** Moves the mouse pointer (macOS).
-
-If you're upgrading, your existing bindings are kept. You can change any of these in the Controls tab.
-
-### Analogue Sticks
-
-By default:
-- **Right stick:** Moves the mouse cursor. Pressing it clicks.
-- **L2 + right stick press:** Performs a secondary mouse click.
-- **Hold L2 while moving the right stick:** Precision cursor movement.
-- **Left stick:** Scrolls and navigates between views.
-
-Sticks can be reassigned and configured in button mode, allowing actions to be assigned to individual stick directions.
-
-> **Tip:** Precision mode uses the left trigger, so if you've bound that trigger to an action, the action will also fire while you hold it. You can turn precision mode off in the Extras tab.
-
-### Extras (Settings → Extras)
-
-| Option | What it does |
-| --- | --- |
-| Rumble on Answer / Strength | Vibration when answering a card (macOS, DualSense). Off by default |
-| DualSense Light Bar / Brightness | Colour-codes the light bar by Anki state (macOS, DualSense) |
-| Cursor Smoothing | Eases in cursor movement; 0 turns it off |
-| Precision Cursor on Left Trigger / Speed % | Slows the cursor while the left trigger is held |
-| Auto-Hide Cursor / Delay | Hides the pointer after a pause |
-| Touchpad Mouse / Sensitivity | Moves the pointer with the DualSense touchpad (macOS) |
-
-## Known Limitations
-
-- Interaction outside the main Anki window, particularly in the browser and preferences, is only partially implemented.
-- Clicking outside Anki or in the title and menu bars does not work.
-- The add-on does not function in the profile window.
-- Webview context menus cannot be opened or closed using the controller.
-
-### Compatibility
-
-- Requires Anki **2.1.66 or later**.
-- Native Bluetooth support, rumble, light bar control, battery status, touchpad mouse and touchpad click are macOS-only.
-- Not compatible with Anjoy.
-- Has minor issues with Customize Keyboard Shortcuts. As a workaround, create a custom action in Contanki's options using your assigned keyboard shortcut.
-
-## Credits & Licence
-
-DualSense Contanki is a modified fork of [Contanki](https://github.com/roxgib/anki-contanki), originally created by **roxgib** (AnkiWeb add-on code `1898790263`).
-
-This project builds upon the original work and retains its applicable licensing and copyright notices.
-
-Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the `LICENSE` file for details.
-
-This is an independent community project and is not affiliated with Sony or Anki.
-Development assistance provided by Claude (Anthropic).
+Licensed under the [GNU AGPL v3.0](LICENSE). Independent project, not affiliated with Sony or Anki.
