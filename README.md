@@ -1,10 +1,19 @@
 ![DualSense Contanki Banner](V2image.jpeg)
 
-# DualSense Contanki V.2.0.0
+# DualSense Contanki 2.0
 
 **Study Anki with your PS5 DualSense. Lean back and get through your cards with your thumbs.**
 
 DualSense Contanki brings together native DualSense support and the study features of Ultimate Anki Controller. It builds on [Contanki](https://github.com/roxgib/anki-contanki).
+
+## Fixes DualSense connection problems
+
+The original Contanki struggled with the DualSense, especially over Bluetooth on macOS. This add-on:
+
+- connects wirelessly on macOS through Apple's `GameController` framework
+- recognises the DualSense and DualSense Edge correctly
+- keeps scanning, so a controller you switch on later is picked up
+- fixes analogue stick and cursor movement
 
 ## Install
 
